@@ -1,2 +1,2 @@
 # Prompt_Engineering-Manual
-A modular, provider-agnostic Prompt Engineering Framework for designing, managing, versioning, testing and automating LLM prompts using Python.
+A curated collection of reusable, manually executable AI prompts designed for ChatGPT, Claude, Gemini and other LLM platforms. This section covers research, software development, Python programming, system architecture, data engineering, FDE workflows, business analysis, documentation and productivity. Each prompt follows a structured format with clearly defined objectives, roles, context, instructions, constraints and expected outputs, enabling consistency, reusability and continuous improvement across different AI platforms.
